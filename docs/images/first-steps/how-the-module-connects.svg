@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-labelledby="title desc">
+  <title id="title">How a UI extension module connects to Jahia</title>
+  <desc id="desc">Four steps: the app-shell loads remoteEntry.js, init.ts adds a callback to the registry, registerRoutes adds an adminRoute to the registry, and the Administration shows the page in the Server accordion.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a96a3"/>
+    </marker>
+    <style>
+      .card { fill: #ffffff; stroke: #d5dbe1; stroke-width: 1.5; }
+      .card-final { fill: #e6f6fc; stroke: #00a0e3; stroke-width: 1.5; }
+      .badge { fill: #00a0e3; }
+      .num { fill: #ffffff; font: 700 13px Helvetica, Arial, sans-serif; }
+      .name { fill: #1f262b; font: 700 14px Menlo, Consolas, "Liberation Mono", monospace; }
+      .ui { fill: #1f262b; font: 700 15px Helvetica, Arial, sans-serif; }
+      .text { fill: #44505b; font: 13px Helvetica, Arial, sans-serif; }
+      .flow { stroke: #8a96a3; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="150" fill="#f5f7f9"/>
+
+  <!-- 1 -->
+  <rect class="card" x="16" y="24" width="190" height="102" rx="8"/>
+  <circle class="badge" cx="111" cy="24" r="13"/>
+  <text class="num" x="111" y="29" text-anchor="middle">1</text>
+  <text class="name" x="111" y="68" text-anchor="middle">remoteEntry.js</text>
+  <text class="text" x="111" y="92" text-anchor="middle">The app-shell loads</text>
+  <text class="text" x="111" y="109" text-anchor="middle">the module</text>
+
+  <path class="flow" d="M210,75 L238,75" marker-end="url(#arrow)"/>
+
+  <!-- 2 -->
+  <rect class="card" x="242" y="24" width="190" height="102" rx="8"/>
+  <circle class="badge" cx="337" cy="24" r="13"/>
+  <text class="num" x="337" y="29" text-anchor="middle">2</text>
+  <text class="name" x="337" y="68" text-anchor="middle">init.ts</text>
+  <text class="text" x="337" y="92" text-anchor="middle">Adds a callback</text>
+  <text class="text" x="337" y="109" text-anchor="middle">to the registry</text>
+
+  <path class="flow" d="M436,75 L464,75" marker-end="url(#arrow)"/>
+
+  <!-- 3 -->
+  <rect class="card" x="468" y="24" width="190" height="102" rx="8"/>
+  <circle class="badge" cx="563" cy="24" r="13"/>
+  <text class="num" x="563" y="29" text-anchor="middle">3</text>
+  <text class="name" x="563" y="68" text-anchor="middle">registerRoutes</text>
+  <text class="text" x="563" y="92" text-anchor="middle">Adds an adminRoute</text>
+  <text class="text" x="563" y="109" text-anchor="middle">to the registry</text>
+
+  <path class="flow" d="M662,75 L690,75" marker-end="url(#arrow)"/>
+
+  <!-- 4 -->
+  <rect class="card-final" x="694" y="24" width="190" height="102" rx="8"/>
+  <circle class="badge" cx="789" cy="24" r="13"/>
+  <text class="num" x="789" y="29" text-anchor="middle">4</text>
+  <text class="ui" x="789" y="68" text-anchor="middle">Server accordion</text>
+  <text class="text" x="789" y="92" text-anchor="middle">The Administration</text>
+  <text class="text" x="789" y="109" text-anchor="middle">shows the page</text>
+</svg>
